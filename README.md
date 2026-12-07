@@ -1,6 +1,4 @@
-# Omkar Salian
-
-**Software engineer · MS in Information Systems @ Northeastern University**
+![Omkar Salian, Software Engineer · Full-Stack, M.S. student at Northeastern University](assets/banner.png)
 
 I build full-stack applications and, more recently, applied AI systems: multi-agent workflows, fine-tuned language models and tools that check their own work. Before grad school I worked as an Associate Software Developer, shipping features in React and .NET.
 
