@@ -1,49 +1,38 @@
-# Hi, I'm Omkar Salian! 👋
+# Omkar Salian
 
-## 🚀 About Me
-- 🎓 Currently pursuing **Master's in Information Systems** at **Northeastern University**.
-- 💡 Experienced in **Web Development, Application Engineering, Program Structure & Algorithms, and Data Management**.
-- 🔍 Exploring the **business management side**, with a keen interest in **Product Management**.
-- 💻 Previously worked as an **Associate Software Developer**, gaining hands-on experience with **React and .NET**.
+**Software engineer · MS in Information Systems @ Northeastern University**
 
----
+I build full-stack applications and, more recently, applied AI systems: multi-agent workflows, fine-tuned language models and tools that check their own work. Before grad school I worked as an Associate Software Developer, shipping features in React and .NET.
 
-## 🛠️ Projects at Northeastern University
-
-### 📌 Student Nexus  
-**Description:**  
-Student Nexus is designed to assist students throughout their university journey by providing a centralized platform that simplifies interactions with universities, brokers, and property listings. This platform streamlines the experience for students after they have finalized their university and course selection.  
-
-**Tech Stack:**  
-- **Frontend:** React, TypeScript, CSS, HTML  
-- **Backend:** REST API Architecture, Postman, Swagger, Express.js, MongoDB  
+[LinkedIn](https://www.linkedin.com/in/omkar-salian-b1a492219/) · [Email](mailto:salian.o@northeastern.edu)
 
 ---
 
-### 📌 Student Hub  
-**Description:**  
-The Housing Management System is an integrated application designed to streamline and manage various operations within a university setting. It includes modules for managing business operations, organizational structures, and specialized centers such as **Maintenance, Dormitory, Doctor, and Diet Centers**. The system supports **role-based operations**, enabling effective task delegation and seamless user interaction.  
+### Featured projects
 
-**Development Setup:**  
-- Install **Java JDK (11 or higher)**  
-- Configure **IDE** (e.g., Eclipse or IntelliJ)  
-- Add necessary libraries:  
-  - `db4o` (Database)  
-  - `JavaMail API` (Email handling)  
+| Project | What it is | Stack |
+|---|---|---|
+| [**InstaLoan LOS**](https://github.com/O7580/instaloan-los) | Instant personal-loan origination platform: eligibility → offer → verification → e-sign → disbursement as a 7-stage state machine with straight-through processing and a full audit trail. | TypeScript · React · Express · Prisma |
+| [**StayMaster**](https://github.com/O7580/INFO6205-Algorithms/tree/main/Final-Project-CodeRangers) | Hotel booking desktop app (team project) with role-based dashboards and hashed-password auth. | Java · JavaFX · Hibernate · PostgreSQL |
+| [**Curve Bike Management System**](https://github.com/O7580/Curve-Bike-DMDD) | Bike-rental database with role-based users, views and PL/SQL packages (team project). | Oracle SQL · PL/SQL |
+| [**Healthcare plan API**](https://github.com/O7580/INFO7255-Big-Data-Indexing) | REST API with JSON-schema validation, Redis storage, Elasticsearch indexing via a RabbitMQ queue and Google OAuth. | Node.js · Redis · Elasticsearch · RabbitMQ |
 
----
-
-## 🎯 Future Goals
-- 📚 Learning **Product Management** skills to transition into a **business and technology-oriented role**.
-- 🤝 Open to collaborations in **Software Development, Web Engineering, and Product Strategy**.
+**Applied AI work (Fall 2026, repos go public after the semester)**
+- **Surge Day:** four AI agents built with the OpenAI Agents SDK that coordinate ambulances, ER beds and specialists during a mass-casualty event. A controlled experiment showed full negotiation roughly doubled the share of critical patients admitted within 60 minutes (15.5% → 32.1%).
+- **LoRA text-to-SQL:** fine-tuned Qwen2.5-1.5B with LoRA to turn a schema and a question into SQL, with before/after evaluation and a Gradio demo.
+- **Job-search agent:** a planning, self-checking agent with versioned shared memory and provenance on every fact.
 
 ---
 
-## 📫 Connect with Me  
-📧 **Email:** [salian.o@northeastern.edu](mailto:salian.o@northeastern.edu)  
-🔗 **LinkedIn:** [Omkar Salian](https://www.linkedin.com/in/omkar-salian-b1a492219/)  
-🐙 **GitHub:** [O7580](https://github.com/O7580)  
+### Tech
+
+**Languages:** Java · Python · TypeScript · JavaScript · SQL · PL/SQL · C#
+**Web & backend:** React · Node.js · Express · .NET · REST APIs · Prisma
+**Data:** PostgreSQL · Oracle · MongoDB · Redis · Elasticsearch · RabbitMQ · SQLite
+**AI / ML:** PyTorch · Hugging Face Transformers · LoRA fine-tuning · OpenAI Agents SDK · Claude API · pandas · Streamlit · Gradio
 
 ---
 
-⭐ **Follow me for updates and new projects!** 🚀
+### Coursework repos
+
+[Application Engineering](https://github.com/O7580/INFO5100-Application-Engineering) ([labs](https://github.com/O7580/INFO5100-Labs), [assignments](https://github.com/O7580/INFO5100-Assignments)) · [Database Design](https://github.com/O7580/DAMG6210-Database-Design) · [Algorithms](https://github.com/O7580/INFO6205-Algorithms) · [Big-Data Indexing](https://github.com/O7580/INFO7255-Big-Data-Indexing)
