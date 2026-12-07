@@ -2,7 +2,7 @@
 
 I build full-stack applications and, more recently, applied AI systems: multi-agent workflows, fine-tuned language models and tools that check their own work. Before grad school I worked as an Associate Software Developer, shipping features in React and .NET.
 
-[LinkedIn](https://www.linkedin.com/in/omkar-salian-b1a492219/) · [Email](mailto:salian.o@northeastern.edu)
+[Portfolio](https://osalian.framer.website) · [LinkedIn](https://www.linkedin.com/in/omkar-salian-b1a492219/) · [Email](mailto:salian.o@northeastern.edu)
 
 ---
 
